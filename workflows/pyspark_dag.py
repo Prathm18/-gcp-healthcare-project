@@ -45,7 +45,7 @@ PYSPARK_JOB_4 = {
 
 
 ARGS = {
-    "owner": "Prathmesh Kasar",
+    "owner": "Prathmesh",
     "start_date": None,
     "depends_on_past": False,
     "email_on_failure": False,
